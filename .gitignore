@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+env/
+
+# Model checkpoints
+best_gnn_model.pth
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor metadata
+.vscode/
+.idea/
